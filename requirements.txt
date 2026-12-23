@@ -1,0 +1,9 @@
+torch>=2.8,<3
+torchvision>=0.23
+transformers==4.57.3
+huggingface-hub>=0.36,<1
+safetensors>=0.6
+datasets==3.6.0
+numpy>=1.26
+scipy==1.16.3
+pytorch-image-generation-metrics==0.6.1

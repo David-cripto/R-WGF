@@ -1,0 +1,12 @@
+--- a/src/Model_OBJ.cpp
++++ b/src/Model_OBJ.cpp
+@@ -227 +227 @@
+-	glm::dvec3 normal;
++	glm::dvec3 normal(0,0,0);
+@@ -296 +296,5 @@
+-		if (g_sharp) {
++		// Use the existing fallback when the closest point is missing or invalid.
++		const bool valid_sharp_projection = flag && !v_faces[i].empty()
++			&& std::isfinite(cpoint[0]) && std::isfinite(cpoint[1])
++			&& std::isfinite(cpoint[2]);
++		if (g_sharp && valid_sharp_projection) {
