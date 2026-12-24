@@ -30,10 +30,7 @@
 
 **R-WGF** turns noise into text, images or geometric data in **one forward pass**. We adapted [Drifting Models](https://arxiv.org/abs/2602.04770) and [W-Flow](https://arxiv.org/abs/2605.11755) for generative modeling on manifolds.
 
-<p align="center">
-  <a href="https://david-cripto.github.io/rwgf-project-page/assets/rwgf-video.mp4?v=5cadc148"><img src="https://david-cripto.github.io/rwgf-project-page/assets/rwgf-video-poster.jpg?v=a9a43bd8" width="90%" alt="Watch the R-WGF video overview, ICLR 2027"></a><br>
-  <a href="https://david-cripto.github.io/rwgf-project-page/assets/rwgf-video.mp4?v=5cadc148"><strong>▶ Watch the video</strong> · 1:34 · 1080p60</a>
-</p>
+https://github.com/user-attachments/assets/92618446-d649-476c-ba78-352b2f984b04
 
 ## Getting started
 
